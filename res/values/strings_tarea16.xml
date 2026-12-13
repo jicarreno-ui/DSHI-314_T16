@@ -1,0 +1,5 @@
+<!-- Copia estas cadenas dentro de <resources> en res/values/strings.xml -->
+<string name="detalle">Detalle del producto</string>
+<string name="proveedores">Proveedores</string>
+<string name="productos">Productos</string>
+<string name="clientes">Clientes</string>
